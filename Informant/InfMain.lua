@@ -821,7 +821,7 @@ local function updateBuyPricesFromMerchant( vendorID )
 	for index = 1, GetMerchantNumItems() do
 		local link = GetMerchantItemLink(index)
 		if (link) then
-			local name, texture, price, quantity, numAvailable, isUsableFlag, extendedCostFlag = GetMerchantItemInfo(index)
+			local name, texture, price, quantity, numAvailable, isUsableFlag, extendedCostFlag = C_MerchantFrame.GetItemInfo(index)
 			if (extendedCostFlag) then
 				--local honorPoints, arenaPoints, itemCount = GetMerchantItemCostInfo(index);
 				-- NOTE - currently not using this information
