@@ -1,7 +1,7 @@
 ## Title: Auctioneer Util: |cff447722Deal Finder
 ## Notes: Shows deals from recent scan.
 ##
-## Interface: 110200, 110207, 120000
+## Interface: 120100, 120105, 120107
 ## LoadOnDemand: 0
 ## Dependencies: Stubby, Auctioneer
 ## OptionalDependencies: !nLog, SlideBar, Configator, Babylonian, DebugLib, TipHelper, LibExtraTip, LibDataBroker
